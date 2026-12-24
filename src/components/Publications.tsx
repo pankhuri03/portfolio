@@ -29,7 +29,7 @@ const publications: PublicationItem[] = [
     year: '2022',
     description:
       'Examined UX design methodologies, measurement techniques, and user-centered principles for web applications.',
-    detailsPath: '/publications/user-experience-study',
+    detailsPath: '/projects/user-experience-study',
     detailsLabel: 'Explore Research',
     paperUrl: 'https://www.irjet.net/archives/V9/i7/IRJET-V9I7425.pdf',
   },
