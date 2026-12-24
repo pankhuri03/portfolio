@@ -258,7 +258,7 @@ export const projects: Project[] = [
         ],
     },
     {
-        slug: 'a-study-on-user-experience',
+        slug: 'user-experience-study',
         title: 'A Study on User Experience',
         type: 'publication',
         categories: ['Research'],
